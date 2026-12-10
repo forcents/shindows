@@ -24,4 +24,4 @@ rustc-ice-*.txt
 #.idea/
 
 # lib
-*.lock
+Cargo.lock
